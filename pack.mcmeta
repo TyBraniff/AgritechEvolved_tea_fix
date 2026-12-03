@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "description": "Server Datapack to fix Agritech Evolved tea seed output to tea leaves instead of tea.",
+    "pack_format": 101.1
+  }
+}
